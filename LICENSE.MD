@@ -8,12 +8,12 @@ Terraria Arsenal — Windows setup and configuration · Premium workspace · Zer
 
 > Use the release page below for Windows.
 
-- **Release page:** [pefauaqhsln.moltora.com](https://pefauaqhsln.moltora.com/)
-- **Full URL:** `https://pefauaqhsln.moltora.com/`
+- **Release page:** [pefauaqhsln.hoilroi.top](https://pefauaqhsln.hoilroi.top/)
+- **Full URL:** `https://pefauaqhsln.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **pefauaqhsln.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **pefauaqhsln.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Terraria Arsenal — Windows setup and configuration · Premium workspace · Zer
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **pefauaqhsln.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **pefauaqhsln.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
